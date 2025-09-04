@@ -74,4 +74,11 @@ class _OfferRideState extends State<OfferRide> {
       decoration: InputDecoration(labelText: label, border: OutlineInputBorder(), filled: true, fillColor: Colors.white),
     );
   }
+
+  @override
+  void dispose() {
+    _leaving.dispose();
+    _going.dispose();
+    super.dispose();
+  }
 }
