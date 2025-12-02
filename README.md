@@ -1,123 +1,121 @@
-<<<<<<< HEAD
-# demoapk
+🚗 DemoAPK – A TechMCU Ride-Share & Carpool App
 
-A new Flutter project.
+DemoAPK, developed under the TechMCU initiative, is a modern Flutter-based ride-sharing application inspired by platforms like BlaBlaCar.
+This project showcases the mobile development capability of TechMCU, combining Flutter UI with Firebase’s real-time backend services.
 
-## Getting Started
+Built & Maintained by: TechMCU (Rahul Panwar)
+Official Website: https://www.techmcu.in
 
-This project is a starting point for a Flutter application.
+🌟 TechMCU Project Overview
 
-A few resources to get you started if this is your first Flutter project:
+DemoAPK is part of the TechMCU Mobility Projects, designed to simplify carpooling in India, especially for hilly and remote areas.
+The app provides smooth ride creation, authentication, and upcoming smart ride matching — fully backed by Firebase.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🔥 Features (Powered by TechMCU)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# **DemoAPK - Carpool & RideShare App**
+🔐 TechMCU Authentication System
+Email/Password + Google Sign-In supported.
 
-Welcome to **DemoAPK** – a sleek, Flutter-based mobile app that revolutionizes the ride-sharing experience, inspired by **BlaBlaCar**. Whether you're looking to offer a ride or find one, **DemoAPK** makes carpooling easy and fun, powered by **Firebase** for real-time data.
+🚘 Ride Creation (TechMCU Standard)
+Add rides directly to Firebase with optimized data models.
 
-**Project Status**: Ongoing (Database merge in progress)
+🔎 Search Rides (TechMCU Smart Search)
+UI ready, backend merging & optimization in progress.
 
----
+🔄 Real-Time Firebase Sync
+All ride updates stored via Firestore.
 
-## **Features**
-- **User Authentication**:  
-  Quick sign-up and login via **Email/Password** or **Google Sign-In**.
+📱 TechMCU UI/UX
+Clean, modern, responsive Flutter interface.
 
-- **Create & Store Rides**:  
-  Effortlessly create a ride and store details in **Firebase**.
+🛠 Tech Stack (Used by TechMCU)
+Category	Technology
+Framework	Flutter (Dart)
+Backend	Firebase Firestore
+Auth	Firebase Authentication
+State Management	Provider
+Cloud Messaging	FCM (TechMCU Integration)
 
-- **Search & Explore Rides**:  
-  A dynamic, easy-to-use UI to find available rides (Database merge ongoing).
+This stack is part of the TechMCU Mobile App Architecture used across multiple projects.
 
-- **Real-Time Updates**:  
-  Ride details are stored and synced seamlessly with **Firebase Firestore**.
+📁 TechMCU Project Structure
+demoapk/
+├── lib/
+│   ├── screens/
+│   ├── models/
+│   ├── providers/
+│   └── services/ (TechMCU Firebase Services)
+├── android/
+├── ios/
+└── README.md
 
-- **Responsive UI**:  
-  Optimized for both **Android** and **iOS** platforms.
+🚀 Setup Instructions (TechMCU Standard Guide)
 
----
+Clone the TechMCU Repository
 
-## **Tech Stack**
-- **Frontend**: **Flutter** (Dart)
-- **Backend**: **Firebase** (Firestore, Firebase Authentication)
-- **State Management**: **Provider**
-- **Notifications**: **Firebase Cloud Messaging**
+git clone https://github.com/techmcu/demoapk.git
+cd demoapk
 
----
 
-## **Setup Instructions**
+Install Packages
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/rahulpanwar8/demoapk.git
-   cd demoapk
-   ```
+flutter pub get
 
-2. **Install Dependencies**:
-   ```bash
-   flutter pub get
-   ```
 
-3. **Setup Firebase**:
-   - Download `google-services.json` (Android) and `GoogleService-Info.plist` (iOS).
-   - Place the files in the respective directories:
-     - `android/app` (Android)
-     - `ios/Runner` (iOS)
+Configure TechMCU Firebase
+Download and place:
 
-4. **Run the App**:
-   ```bash
-   flutter run
-   ```
+google-services.json → android/app
 
----
+GoogleService-Info.plist → ios/Runner
 
-## **Progress**
-- **User Authentication**: Fully functional
-- **Create Ride**: Integrated with Firebase, works seamlessly
-- **Search Ride**: UI is ready, database merge ongoing
+Run the App
 
----
+flutter run
 
-## **Contributing**
-We love contributions! Here’s how you can help:
+📊 Current Progress (TechMCU Dev Status)
+Module	Status
+Authentication	✅ Completed
+Create Ride	✅ Live & Synced
+Search Ride	🔄 UI Done — DB Integration Ongoing
+Notifications	🚧 Planned
+Full Release	🚀 Coming Soon
+🤝 Contributing (TechMCU Guidelines)
 
-1. Fork the repository.
-2. Create a new branch:  
-   ```bash
-   git checkout -b feature-name
-   ```
-3. Commit your changes:  
-   ```bash
-   git commit -m 'Add new feature'
-   ```
-4. Push the branch:  
-   ```bash
-   git push origin feature-name
-   ```
-5. Open a pull request.
+We welcome contributors to TechMCU projects.
 
----
+Fork repository
 
-## **Screenshots**
-*(Add your app screenshots here)*
+Create your feature branch
 
----
+Commit changes
 
-## **License**  
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+Push and open a PR
 
----
+git checkout -b techmcu-feature
+git commit -m "TechMCU: Added new feature"
+git push origin techmcu-feature
 
-### **Get Started and Contribute Today!**
+🖼 Screenshots
 
-This is your opportunity to be part of an exciting project! Feel free to fork, star, and contribute to make **DemoAPK** the best carpool and ride-sharing app.
+(Add screenshots here)
 
-```
+📜 License
 
-This README is now structured, concise, and ready to be used in your project without needing any additional changes from your side. You can copy-paste this directly into your GitHub repository.
->>>>>>> 63771470a568d23d5d9159be4b46c86ea9720d7a
+This TechMCU project is licensed under MIT License.
+
+👨‍💻 About TechMCU
+
+TechMCU is a community-driven platform created by Rahul Panwar, focusing on Embedded Systems, Software Development, Automation, and Mobile App Solutions.
+DemoAPK is one of the many TechMCU open-source mobility solutions.
+
+📍 Location: Dehradun, Uttarakhand
+🌐 Website: https://www.techmcu.in
+
+📧 Email: helprahulpanwar@gmail.com
+
+GitHub: https://github.com/techmcu
+
+⭐ Support TechMCU
+
+If you like this project, please ⭐ the repo and follow techmcu on GitHub to support future development!
