@@ -132,3 +132,10 @@ class _FindRideState extends State<FindRide> {
     );
   }
 }
+
+  @override
+  void dispose() {
+    _leavingController.dispose();
+    _goingController.dispose();
+    super.dispose();
+  }
